@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link href="src/output.css" rel="stylesheet" />
+  </head>
+  <body
+    class="min-h-screen bg-linear-to-br from-black via-purple-900 to-purple-500 text-white"
+  >
+    <!-- Logo Transparan -->
+    <div
+      class="fixed inset-0 flex items-center justify-center opacity-5 pointer-events-none"
+    >
+      <img src="img/logo.png" class="w-600px blur-md" />
+    </div>
+
+    <!-- navbar -->
+    <nav
+      class="fixed top-0 left-0 w-full z-50 flex justify-between items-center bg-black/40 backdrop-blur-md px-16 py-4"
+    >
+      <div class="text-2xl font-bold">S.LW</div>
+
+      <ul class="flex gap-4 text-sm font-semibold">
+        <li>
+          <a
+            href="#"
+            class="bg-purple-600 px-4 py-2 rounded-lg hover:bg-purple-500 transition"
+            >Home</a
+          >
+        </li>
+        <li>
+          <a
+            href="#"
+            class="bg-purple-600 px-4 py-2 rounded-lg hover:bg-purple-500 transition"
+            >About me</a
+          >
+        </li>
+        <li>
+          <a
+            href="#"
+            class="bg-purple-600 px-4 py-2 rounded-lg hover:bg-purple-500 transition"
+            >Product</a
+          >
+        </li>
+        <li>
+          <a
+            href="#"
+            class="bg-purple-600 px-4 py-2 rounded-lg hover:bg-purple-500 transition"
+            >Contact</a
+          >
+        </li>
+      </ul>
+    </nav>
+
+    <!-- wrapper -->
+    <div class="px-16 py-6 pt-24">
+      <!-- main -->
+      <div class="flex items-center justify-between">
+        <!-- text kiri -->
+        <div class="max-w-xl">
+          <h1 class="text-6xl font-extrabold mb-4">
+            <span class="text-purple-400">HELLO,</span>
+            <span class="text-purple-300">IM RAFIF</span>
+          </h1>
+          <p class="text-xl text-gray-300 mb-6">im a website programmer</p>
+          <p class="text-gray-200 mb-10">
+            I build modern websites and creative designs.
+          </p>
+          <button
+            class="cursor-pointer bg-blue-700 px-8 py-3 rounded-full hover:bg-blue-500 transition flex items-center gap-3"
+          >
+            Download
+            <img
+              src="img/logo_download.png"
+              alt="download icon"
+              class="w-5 h-5"
+            />
+          </button>
+        </div>
+        <!-- gambar kanan -->
+        <div class="border-6 border-white p-2 bg-purple-950">
+          <img src="img/me.png" class="w-72" />
+        </div>
+      </div>
+    </div>
+    <div class="pt-20">
+      <!-- Section Skill -->
+      <div class="grid grid-cols-2 gap-16 mt-14 ml-24">
+        <!-- LEFT SIDE -->
+        <div>
+          <!-- Soft Skill -->
+          <h2 class="text-4xl font-extrabold mb-6">SOFT SKILL</h2>
+          <div class="text-gray-200 text-base space-y-2">
+            <p>Analytical | Curious</p>
+            <p>Persistent | Reflective</p>
+          </div>
+
+          <!-- Set Skill -->
+          <h2 class="text-4xl font-extrabold mt-12 mb-6">SET SKILL</h2>
+          <div class="text-gray-200 text-base space-y-2">
+            <p>Beginner Developer</p>
+            <p>Basic Designer</p>
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div>
+          <!-- Technical Skill -->
+          <h2 class="text-4xl font-extrabold mb-8">TECHNICAL SKILL</h2>
+
+          <div class="grid grid-cols-2 gap-12 w-fit ml-16">
+            <img
+              src="img/am.jpg"
+              class="w-20 h-20 bg-black p-4 rounded-xl"
+            />
+            <img
+              src="img/ip.jpg"
+              class="w-20 h-20 bg-black p-4 rounded-xl"
+            />
+            <img
+              src="img/vscode.jpg"
+              class="w-20 h-20 bg-black p-4 rounded-xl"
+            />
+            <img
+              src="img/figma.jpg"
+              class="w-20 h-20 bg-black p-4 rounded-xl"
+            />
+          </div>
+
+          <!-- About Me Box -->
+          <div
+            class="bg-purple-800/70 backdrop-blur-md rounded-xl p-6 mt-8 max-w-lg"
+          >
+            <h3 class="text-purple-300 text-lg font-semibold mb-2">
+              About Me:
+            </h3>
+            <p class="text-gray-200 leading-relaxed">
+              My name is Muhammad Rafif Asyifalah. I am a programmer and
+              designer with around 7 months of experience. I enjoy building
+              websites and learning new technologies. I continue creating
+              projects to improve my programming and design skills.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- finish project -->
+    <section class="text-center py-16 px-4">
+  <h1 class="text-3xl md:text-4xl font-bold mb-12 tracking-wide">
+    MY FINISHED PROJECT
+  </h1>
+
+  <div class="flex flex-col md:flex-row justify-center items-center gap-10">
+    
+    <!-- Project 1 -->
+    <div
+      class="bg-black/30 rounded-xl overflow-hidden shadow-lg w-350px md:w-500px hover:scale-105 transition duration-300"
+    >
+      <img src="img/website.png" class="w-full h-auto" />
+    </div>
+
+    <!-- Project 2 (BOT) -->
+<div
+  class="bg-black/30 rounded-xl overflow-hidden shadow-lg w-200px hover:scale-105 transition duration-300"
+>
+  <img src="img/bot.png" class="w-full h-auto" />
+</div>
+
+  </div>
+</section>
+
+<!-- SECTION 2 -->
+<section class="text-center py-16 px-4">
+  <h1 class="text-3xl md:text-4xl font-bold mb-12 tracking-wide">
+    OTHER MY FINISHED PROJECT
+  </h1>
+
+  <div class="flex flex-col md:flex-row justify-center items-center gap-10">
+
+    <!-- Project 3 -->
+    <div
+      class="bg-black/30 rounded-xl overflow-hidden shadow-lg w-350px hover:scale-105 transition duration-300"
+    >
+      <img src="img/banner.png" class="w-full h-auto" />
+    </div>
+
+    <!-- Project 4 -->
+    <div
+      class="bg-black/30 rounded-xl overflow-hidden shadow-lg w-350px hover:scale-105 transition duration-300"
+    >
+      <img src="img/agnes.png" class="w-full h-auto" />
+    </div>
+
+  </div>
+</section>
+
+   
+    <!-- FOOTER -->
+    <footer class="bg-purple-900/70 text-center py-10 mt-10">
+      <!-- Social -->
+      <div class="flex justify-center items-center gap-6 mb-5">
+        <a href="#">
+          <img
+            src="img/facebook_logo.png"
+            class="w-6 h-6 hover:scale-110 transition"
+          />
+        </a>
+
+        <a href="#">
+          <img
+            src="img/ig_logo.png"
+            class="w-6 h-6 hover:scale-110 transition"
+          />
+        </a>
+
+        <a href="#">
+          <img
+            src="img/x_logo.png"
+            class="w-6 h-6 hover:scale-110 transition"
+          />
+        </a>
+      </div>
+
+      <!-- Menu -->
+      <div class="flex justify-center gap-6 text-sm mb-4">
+        <a href="#" class="hover:underline">Home</a>
+        <a href="#" class="hover:underline">About Me</a>
+        <a href="#" class="hover:underline">Project</a>
+        <a href="#" class="hover:underline">Contact Us</a>
+<!--copyright-->
+      </div>
+        <p>Created by Shiro_Nakayama. | © 2026.</p>
+      </div>
+    </footer>
+  </body>
+</html>
